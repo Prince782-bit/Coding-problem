@@ -1,0 +1,509 @@
+1. TELL ME ABOUT YOUR SELF.
+Grateful to have this opportunity to introduce myself. my name is prince,
+i am putting up in gurugram basically i am from kanpur. as for as my qualification are concerned.
+I am persuing BE in cse branch form SSSUTMS. I am a fresher and interested in Data Analytics. I have learned Python, SQL, Excel, 
+Power BI, Pandas, and NumPy. I have completed data analysis projects to improve my practical skills.
+I am looking for an opportunity to start my career and contribute to the company.
+Thank you.
+  
+
+2. TELL ME ABOUT YOUR FAMILY.
+If i talk about my family. i live in nuclearn family. i am the only child in the family, we all live together, and my family 
+love and support each other.
+
+
+3. TELL ME SOMETHING ABOUT YOUR HOBBY AND AREA OF INTEREST.
+I realy like to doing some physical exercise outdoor moreover, i like to spend time with my family by having a 
+chit chat with them.
+
+
+4. WHAT IS YOUR STRENGTH?
+I am highly disciplined person having a positive approach towords life, i love to socilize and loyal to my work.
+
+
+
+5. WHAT IS YOUR WEAKNESS?
+One of my weaknesses is that I sometimes spend extra time checking my work because I want it to be accurate.
+However, I am improving my time management so that I can complete my work efficiently.
+
+
+6. WHAT ARE DOING TO OVECOME YOUR WEAKNESS?
+I make a daily plan and set deadlines for my tasks.
+I also practice time management and focus on completing my work with both speed and accuracy.
+
+
+
+7. Where do you see yourself in 5 years?
+In the next five years, I see myself as a skilled Data Analyst.
+I want to gain experience, improve my technical skills, and take more responsibilities.
+I also want to contribute to the growth of the company.
+
+8. Where do you see yourself in 10 years?
+In the next ten years, I see myself in a senior position, such as a Senior Data Analyst or Team Lead.
+I want to guide junior team members and contribute to important business decisions using data.
+
+
+  
+
+
+
+
+
+
+
+
+
+
+5. WHAT IS YOUR WEAKNESS?
+I can not say no to anybody thus, i get emostionally attach. i tend to stick on one task untill it get finished.
+6. WHAT ARE DOING TO OVECOME YOUR WEAKNESS?
+I am trying to make myself mentally strong furthermore, i started making strategies to divide the task into chunks so that 
+it will not cause any delays.
+
+
+7. DESCRIBE YOUR SORT TERM GOAL, WHERE DO YOU SEE YOURSELF IN FIVE YEARS.
+I would see myself as a reputed member in your company who have gained lot of experience in order to serve better
+result.
+
+8. DESCRIBE YOUR LONG TERM GOAL, WHERE DO YOU SEE YOURSELF IN 10 YEARS.
+In another 10 years i will have grab the senior position in this company where i would like to guide my juniors.
+
+
+
+Top 50 HR Interview Questions (Data Analyst Fresher)
+1. Self Introduction
+2. Tell me about yourself.
+3. Walk me through your resume.
+4. Tell me something about yourself that is not on your resume.
+5. Introduce yourself in one minute.
+6. Describe yourself in three words.
+
+Family & Background
+7. Tell me about your family.
+8. Where are you from?
+9. Why did you move to this city?
+10. Tell us about your educational background.
+11. Why did you choose Computer Science?
+
+Career Choice
+12. Why do you want to become a Data Analyst?
+13. Why did you choose this career?
+14. What motivates you to work in Data Analytics?
+15. What are your career goals?
+16. Why should we hire you?
+
+Company
+17. Why do you want to join our company?
+18. What do you know about our company?
+19. What do you know about this role?
+20. Why should we select you over other candidates?
+21. What are your expectations from this company?
+
+Strength & Weakness
+22. What are your strengths?
+23. What is your biggest weakness?
+24. How are you working to overcome your weakness?
+25. What is your biggest achievement?
+26. What motivates you?
+
+Projects
+27. Tell me about your best project.
+28. Explain your project in brief.
+29. What challenges did you face in your project?
+30. What did you learn from your project?
+31. Which project are you most proud of and why?
+
+Behavior
+32. How do you handle criticism?
+33. How do you handle pressure?
+34. How do you prioritize your work?
+35. Tell me about a mistake you made.
+36. How do you manage deadlines?
+
+Teamwork
+37. Are you a team player?
+38. Have you ever led a team?
+39. Tell me about a conflict in your team.
+40. How do you communicate with teammates?
+41. What would you do if a teammate is not cooperating?
+
+Career & Future
+42. Where do you see yourself in 5 years?
+43. Where do you see yourself in 10 years?
+44. Why don't you have any work experience?
+45. Are you willing to relocate?
+46. Are you comfortable working in shifts?
+
+Final Questions
+47. What are your salary expectations?
+48. When can you join?
+49. If you are not selected today, what will you do?
+50. Do you have any questions for us?
+51. Why should we hire you instead of another candidate?
+
+
+
+⭐ Bonus
+What are your hobbies?
+What are your interests?
+Are you applying to other companies?
+Why should we not hire you?
+What is success according to you?
+What is failure according to you?
+What makes you unique?
+What kind of manager do you prefer?
+What are your expectations from your manager?
+Tell me something that is not in your resume.
+
+
+
+
+
+
+2. Walk me through your resume.
+Hindi: अपने Resume के बारे में बताइए।
+I am pursuing a Bachelor of Engineering in Computer Science.
+I have learned Python, SQL, Excel, Power BI, Pandas, and NumPy.
+I have completed projects such as HR Data Analytics, Zomato Data Analysis, SQL projects, and Power BI dashboards.
+I am a fresher and looking for an opportunity to apply my skills and gain practical experience.
+
+
+3. Tell me something about yourself that is not on your resume.
+Hindi: अपने बारे में ऐसी बात बताइए जो Resume में नहीं है।
+I enjoy learning new skills every day. I like solving problems and improving myself. I believe in continuous learning and always try to become better.
+
+4. Introduce yourself in one minute.
+Hindi: 1 मिनट में अपना परिचय दीजिए।
+Hello.
+My name is Prince.
+I am from Kanpur and currently living in Gurugram.
+I am pursuing a Bachelor of Engineering in Computer Science.
+I have learned Python, SQL, Excel, Power BI, Pandas, and NumPy. I have completed several data analytics projects.
+I am a hardworking and quick learner. I want to start my career as a Data Analyst and grow with your company.
+Thank you.
+
+5. Describe yourself in three words.
+Hindi: अपने आपको केवल तीन शब्दों में बताइए।
+I would describe myself as hardworking, responsible, and quick learner.
+
+6. Tell me about your family.
+Hindi: अपने परिवार के बारे में बताइए।
+I belong to a small nuclear family. My family always supports and motivates me. We respect each other
+ and help each other in every situation.
+
+7. Where are you from?
+Hindi: आप कहाँ से हैं?
+I am from Kanpur, Uttar Pradesh. Currently, I am living in Gurugram for better career opportunities.
+
+8. Why did you move to this city?
+Hindi: आप इस शहर में क्यों आए?
+I moved to Gurugram because it has many opportunities in the IT and Data Analytics field. I want to learn, gain 
+experience, and build my career here.
+
+9. Tell us about your educational background.
+Hindi: अपनी शिक्षा के बारे में बताइए।
+I am pursuing a Bachelor of Engineering in Computer Science from SSSUTMS.
+During my studies, I learned programming, databases, Python, SQL, Excel, and Power BI.
+I also completed several projects to improve my practical knowledge in Data Analytics.
+
+
+10. Why did you choose Computer Science?
+Hindi: आपने Computer Science क्यों चुना?
+I chose Computer Science because I enjoy technology and problem-solving.
+During my studies, I became interested in programming and data analysis.
+That is why I decided to build my career as a Data Analyst.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+11. Why do you want to become a Data Analyst?
+Hindi: आप Data Analyst क्यों बनना चाहते हैं?
+I want to become a Data Analyst because I enjoy working with data and solving problems.
+I like finding useful insights from data that help businesses make better decisions.
+I have learned Python, SQL, Excel, and Power BI, and I want to use these skills in my career.
+
+
+
+12. Why did you choose this career?
+Hindi: आपने यही करियर क्यों चुना?
+I chose this career because I enjoy working with numbers, data, and technology.
+Data Analytics combines problem-solving and business understanding, which makes this career interesting for me.
+I also enjoy learning new tools and improving my analytical skills.
+
+
+13. What motivates you to work in Data Analytics?
+Hindi: Data Analytics में काम करने की प्रेरणा आपको कहाँ से मिलती है?
+I am motivated by solving real-world problems using data.
+I enjoy learning new technologies and finding useful insights that can help a business grow.
+Every project gives me an opportunity to improve my skills.
+
+
+14. What are your career goals?
+Hindi: आपके Career Goals क्या हैं?
+My goal is to become a skilled Data Analyst.
+I want to improve my technical and analytical skills by working on real-world projects.
+In the future, I would like to take more responsibilities and grow professionally.
+
+15. Why should we hire you?
+Hindi: हम आपको ही नौकरी क्यों दें?
+I am a quick learner, hardworking, and eager to learn.
+Although I am a fresher, I have learned Python, SQL, Excel, Power BI, and completed data analytics projects.
+I am confident that I can learn quickly, work sincerely, and contribute to your team.
+
+
+16. Why do you want to join our company?
+Hindi: आप हमारी कंपनी में क्यों काम करना चाहते हैं?
+I want to join your company because it has a good reputation and provides learning opportunities.
+I believe I can improve my skills by working with experienced professionals and contribute to the company's success.
+
+
+
+17. What do you know about our company?
+Hindi: आप हमारी कंपनी के बारे में क्या जानते हैं?
+From my research, I know that your company is well known for its quality work and professional environment.
+It focuses on innovation, customer satisfaction, and employee growth.
+That is one of the reasons I want to work here.
+
+
+18. What do you know about this role?
+Hindi: इस Job Role के बारे में आप क्या जानते हैं?
+As a Data Analyst, I will collect, clean, and analyze data.
+I will create reports and dashboards, identify trends, and help the company make better business decisions using data.
+
+
+19. Why should we select you over other candidates?
+Hindi: दूसरे उम्मीदवारों की बजाय हम आपको क्यों चुनें?
+I am a hardworking and quick learner.
+I have a strong interest in Data Analytics and have worked on projects to improve my practical skills.
+I am ready to learn, adapt quickly, and give my best to the company.
+
+
+20. What are your expectations from this company?
+Hindi: आपको हमारी कंपनी से क्या उम्मीद है?
+I expect a good learning environment where I can improve my technical skills.
+I want to work on real projects, learn from experienced team members, and grow professionally while
+ contributing to the company's success.
+
+
+
+
+
+
+
+
+
+
+21. What are your strengths?
+Hindi: आपकी सबसे बड़ी ताकत क्या है?
+My strengths are that I am a quick learner, hardworking, and responsible.
+I enjoy solving problems and always try to complete my work on time.
+I am also willing to learn new technologies and improve my skills.
+
+
+22. What is your biggest weakness?
+Hindi: आपकी सबसे बड़ी कमजोरी क्या है?
+One of my weaknesses is that I sometimes spend extra time checking my work because I want it to be accurate.
+However, I am improving my time management so that I can complete my work efficiently.
+
+
+
+23. How are you working to overcome your weakness?
+Hindi: अपनी कमजोरी को दूर करने के लिए आप क्या कर रहे हैं?
+I make a daily plan and set deadlines for my tasks.
+I also practice time management and focus on completing my work with both speed and accuracy.
+
+24. What is your biggest achievement?
+Hindi: आपकी सबसे बड़ी उपलब्धि क्या है?
+My biggest achievement is learning Data Analytics skills on my own and completing multiple projects using Python, SQL, Excel, and Power BI.
+These projects helped me improve my practical knowledge and confidence.
+
+
+25. What motivates you?
+Hindi: आपको काम करने की प्रेरणा कहाँ से मिलती है?
+I am motivated by learning new things and solving real-world problems.
+Every new challenge helps me improve my skills and become more confident.
+
+
+
+26. Tell me about your best project.
+Hindi: अपने सबसे अच्छे Project के बारे में बताइए।
+One of my best projects is HR Data Analytics.
+In this project, I analyzed employee data to identify trends and generate useful insights.
+I used Python, Pandas, Excel, and Power BI to clean, analyze, and visualize the data.
+
+
+27. Explain your project in brief.
+Hindi: अपने Project को संक्षेप में समझाइए।
+The goal of my project was to analyze data and create meaningful reports.
+First, I cleaned the dataset using Python and Pandas.
+Then I analyzed the data and created dashboards in Power BI to present the results clearly.
+
+28. What challenges did you face in your project?
+Hindi: Project में आपको कौन-कौन सी समस्याएँ आईं?
+One challenge I faced was handling missing values and duplicate records in the dataset.
+I solved this problem by cleaning the data using Pandas before starting the analysis.
+
+29. What did you learn from your project?
+Hindi: आपने अपने Project से क्या सीखा?
+I learned how to clean data, analyze information, and create dashboards.
+I also improved my problem-solving, analytical thinking, and technical skills.
+
+
+30. Which project are you most proud of and why?
+Hindi: आपको किस Project पर सबसे ज़्यादा गर्व है और क्यों?
+I am most proud of my HR Data Analytics project because it helped me apply my technical skills to solve a real-world problem.
+It also improved my confidence and practical knowledge in Data Analytics.
+
+
+31. How do you handle criticism?
+Hindi: अगर कोई आपकी आलोचना (Feedback) करे तो आप क्या करते हैं?
+I take criticism positively because it helps me improve.
+I listen carefully, understand my mistakes, and work on them.
+I believe feedback helps me become better.
+
+32. How do you handle pressure?
+Hindi: आप काम के दबाव (Pressure) को कैसे संभालते हैं?
+I stay calm and focus on the most important tasks first.
+I divide my work into smaller parts and complete them one by one.
+This helps me work efficiently even under pressure.
+
+33. How do you prioritize your work?
+Hindi: आप अपने काम की प्राथमिकता कैसे तय करते हैं?
+I first identify the urgent and important tasks.
+Then I make a simple plan and complete high-priority work before less important tasks.
+This helps me finish my work on time.
+
+
+34. Tell me about a mistake you made.
+Hindi: अपनी किसी गलती के बारे में बताइए।
+During one of my projects, I used the wrong data file by mistake.
+After checking the results, I found the error and corrected it.
+This experience taught me to verify my data carefully before starting the analysis.
+
+
+
+35. How do you manage deadlines?
+Hindi: आप समय पर काम कैसे पूरा करते हैं?
+I make a plan before starting my work.
+I set small goals and complete them step by step.
+This helps me finish my tasks before the deadline.
+
+
+36. Are you a team player?
+Hindi: क्या आप टीम में काम कर सकते हैं?
+Yes, I enjoy working in a team.
+I respect everyone's ideas, communicate clearly, and support my teammates.
+I believe teamwork helps achieve better results.
+
+37. Have you ever led a team?
+Hindi: क्या आपने कभी टीम को लीड किया है?
+As a fresher, I have not officially led a team.
+However, during my college projects, I worked closely with my teammates, shared responsibilities, and
+helped complete the project on time.
+
+
+38. Tell me about a conflict in your team.
+Hindi: टीम में कभी किसी से मतभेद हुआ? आपने कैसे संभाला?
+During a college project, my teammates had different ideas about the solution.
+We discussed the problem, listened to everyone's opinion, and selected the best approach together.
+The project was completed successfully.
+
+
+39. How do you communicate with teammates?
+Hindi: आप अपनी टीम के साथ कैसे communicate करते हैं?
+I communicate politely and clearly.
+I listen carefully to others, share my ideas respectfully, and always try to avoid misunderstandings.
+
+40. What would you do if a teammate is not cooperating?
+Hindi: अगर आपका Team Member सहयोग नहीं कर रहा हो तो आप क्या करेंगे?
+First, I would talk to my teammate politely and try to understand the reason.
+If the problem continues, I would inform the team leader and work together to find a solution.
+I believe communication is the best way to solve such problems.
+
+
+41. Where do you see yourself in 5 years?
+In the next five years, I see myself as a skilled Data Analyst.
+I want to gain experience, improve my technical skills, and take more responsibilities.
+I also want to contribute to the growth of the company.
+
+42. Where do you see yourself in 10 years?
+In the next ten years, I see myself in a senior position, such as a Senior Data Analyst or Team Lead.
+I want to guide junior team members and contribute to important business decisions using data.
+
+43. Why don't you have any work experience?
+Hindi: आपके पास कोई Work Experience क्यों नहीं है?
+I am a fresher, so I do not have professional work experience yet.
+However, I have completed several projects and online courses to improve my practical knowledge.
+I am eager to learn and start my professional career.
+
+
+44. Are you willing to relocate?
+Hindi: क्या आप दूसरे शहर में काम करने के लिए तैयार हैं?
+Yes, I am willing to relocate if it is required by the company.
+I see it as a good opportunity to learn, grow, and gain new experiences.
+
+
+45. Are you comfortable working in shifts?
+Hindi: क्या आप अलग-अलग शिफ्ट में काम कर सकते हैं?
+Yes, I am comfortable working in shifts if required by the company.
+I am flexible and ready to adjust according to business needs.
+
+46. What are your salary expectations?
+Hindi: आपकी Salary Expectation क्या है?
+As a fresher, my first priority is to learn and gain experience.
+I believe the company will offer a fair salary according to my skills and the role.
+I am open to discussing it.
+
+
+47. When can you join?
+Hindi: आप कब से जॉइन कर सकते हैं?
+I can join immediately, or as per the company's joining process.
+
+
+48. What if you are not selected today?
+Hindi: अगर आज आपका चयन नहीं हुआ तो आप क्या करेंगे?
+If I am not selected today, I will take it as a learning experience.
+I will continue improving my skills and prepare better for future opportunities.
+I believe every interview helps me grow.
+
+49. Do you have any questions for us?
+Hindi: क्या आपके मन में हमारे लिए कोई सवाल है?
+Yes, thank you.
+I have a few questions.
+What does the training process look like for freshers?
+What tools and technologies does your Data Analytics team use?
+How do you measure the performance of a Data Analyst in your company?
+
+
+50. Why should we hire you?
+Hindi: हम आपको क्यों Hire करें?
+I am a hardworking and quick learner.
+Although I am a fresher, I have learned Python, SQL, Excel, Power BI, Pandas, and NumPy, and 
+I have completed several Data Analytics projects.
+I am eager to learn, adapt quickly, and contribute to your company.
+If you give me this opportunity, I will work with honesty, dedication, and a positive attitude.
+
+⭐ Final HR Interview Tips
+✔️ Do's
+Smile and greet the interviewer.
+Maintain eye contact.
+Speak slowly and clearly.
+Be honest.
+Keep answers between 30–60 seconds.
+
+If you don't know an answer, say:
+"I'm not sure about that right now, but I'm willing to learn."
